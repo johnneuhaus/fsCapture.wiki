@@ -1,4 +1,4 @@
-fsCapture.py is a script written to automate the collection of field strength data with the R&S ETL Analyzer in Osborn Engineering's field measurements truck. The truck has an antenna at the top of a 30-foot collapsible mast. The antenna feeds the analyzer. At each measurement site, a series of measurements are made and captured by taking a screen shot of each measurement. Then, field strength and GPS coordinates are recorded in a CSV file during a 100-foot run.
+fsCapture.py is a script written to automate the collection of field strength data with the R&S ETL Analyzer in Osborn Engineering's field measurements truck. The analyzer is fed from a calibrated antenna at the top of the truck's 30-foot collapsible mast. At each measurement location, a series of measurements is made and captured by taking a screen shot of each measurement. Then, field strength and GPS coordinates are recorded in a CSV file during a 100-foot run.
 
 When the script is run for the first time, it prompts for settings:
 
