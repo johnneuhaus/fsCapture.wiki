@@ -56,7 +56,7 @@ After the script connects to the instrument, it displays the main menu:
 
 Menu item 12 will make 6 different measurements of the received signal and record them as screen shots. 
 
-Menu item 13 will start collecting field strength values, either for a duration as entered by the user, or until ENTER is pressed again.
+Menu item 13 will start collecting field strength values, either for a duration entered by the user, or until ENTER is pressed again.
 
 Menu item 14 will prompt the user for information about site conditions and then export it, along with the GPS coordinates and the instrument identification, to an Excel file.
 
