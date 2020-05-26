@@ -11,8 +11,8 @@ This script calls a channel table in the ETL analyzer. Copy the channel table "[
  4. Create a new shortcut on the desktop to the location of the script:  `python.exe C:\Shared\batch_files\fsCapture.py`
 
 ## Linux
-Install Python and the modules listed above. Save the script to your computer. Launch it with a command like this:
+Install Python and the modules listed above. Save the script to your computer. Launch it with a command like this: 
 
-    `env python3 ~/bin/fsCapture.py info ~/.fscapture/fsCapture.INI`
+`env python3 ~/bin/fsCapture.py info ~/.fscapture/fsCapture.INI`
 
 The first argument to the script is the log detail and can be 'debug' or 'info'. The second argument is the INI file. The log is stored in the same directory as the INI file.
