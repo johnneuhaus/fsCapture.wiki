@@ -1,5 +1,5 @@
 ## Channel table
-This script calls a channel table in the ETL analyzer. Copy the channel table "TV-USA-ATSC.CHT" to `C:\R_S\instr\catv\channel_tables` in the ETL analyzer.
+This script calls a channel table in the ETL analyzer. Copy the channel table "[TV-USA-ATSC.CHT](/johnneuhaus/fsCapture/blob/master/TV-USA-ATSC.CHT)" to `C:\R_S\instr\catv\channel_tables` in the ETL analyzer.
 
 ## Windows
  1. Download and install Python from python.org on the computer that will be running this script.
