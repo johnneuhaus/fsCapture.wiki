@@ -1,0 +1,9 @@
+## Channel table
+This script calls a channel table in the ETL analyzer. Copy the channel table "TV-USA-ATSC.CHT" to "C:\R_S\instr\catv\channel_tables" in the ETL analyzer.
+
+## Windows
+ 1. Download and install Python from python.org on the computer that will be running this script.
+ 2. Issue the following at a CMD prompt to install required Python modules:
+       >`pip install openpyxl pyvisa pyvisa-py ntplib`
+ 3. Save fsCapture.py to the computer. I put it in C:\Shared\batch_files\fsCapture.py but you can put it elsewhere.
+ 4. Create a new shortcut on the desktop to this location:  "python.exe C:\Shared\batch_files\fsCapture.py"
